@@ -1,0 +1,158 @@
+/* Import a clean modern font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Vibrant Gradient Background */
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Glassmorphism Container Effect */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  text-align: center;
+  color: #1e1e1e;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.input-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+/* Modernized Input Field */
+#taskInput {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #e1e1e1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+#taskInput:focus {
+  border-color: #74ebd5;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(116, 235, 213, 0.2);
+}
+
+/* Stylish Gradient Button */
+#addTaskBtn {
+  padding: 14px 22px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#addTaskBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(118, 75, 162, 0.3);
+}
+
+#addTaskBtn:active {
+  transform: translateY(1px);
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* Elegant List Items */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border-left: 5px solid #667eea;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  font-size: 16px;
+  color: #333;
+}
+
+li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Subtle Delete Button */
+.delete-btn {
+  background-color: transparent;
+  color: #ff4757;
+  border: 2px solid #ff4757;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #ff4757;
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 71, 87, 0.3);
+}
+
+li span {
+  overflow-wrap: break-word; /* Forces long unbroken text to wrap to the next line */
+  word-break: break-word;    /* Ensures long strings (like URLs) don't overflow */
+  max-width: 75%;            /* Limits the width so it doesn't push the delete button away */
+  line-height: 1.4;          /* Adds a bit of breathing room between multiple lines */
+}
+
+/* Groups the checkbox and text together on the left */
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 75%; 
+}
+
+/* Styles the tick mark */
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #667eea; /* Makes the tick mark match our button theme */
+  flex-shrink: 0;
+}
+
+/* The style applied when a task is checked off */
+.completed {
+  text-decoration: line-through;
+  color: #a0a0a0;
+  transition: all 0.3s ease;
+}
